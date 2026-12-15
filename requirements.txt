@@ -1,0 +1,22 @@
+# Core data & numerical
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+
+# Machine learning
+scikit-learn>=1.3
+
+# Visualization (used for KDE plot)
+matplotlib>=3.7
+seaborn>=0.13
+
+# Jupyter / notebook (optional — for running mic-experiments.ipynb)
+ipython>=8.0
+jupyter>=1.0
+
+# Optional boosts (recommended for ensembles)
+xgboost>=2.0
+lightgbm>=4.0
+
+# Persistence
+joblib>=1.3
